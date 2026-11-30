@@ -11,7 +11,7 @@ const program = new Command();
 program
   .name("audit-ledger")
   .description("Tamper-evident audit log (hash-chained, optional Ed25519 signatures) — CLI")
-  .version("0.1.0");
+  .version("0.1.3");
 
 program
   .command("init")
